@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Antigravity Brave Bridge",
+  "version": "1.0.0",
+  "description": "Connects your open Brave/Chromium browser tabs to a local MCP bridge server.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "alarms",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_title": "Antigravity Brave Bridge (Click to reconnect)"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}

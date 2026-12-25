@@ -1,0 +1,18 @@
+# Local secrets & generated configuration (NEVER commit!)
+bridge_token.txt
+extension/config.js
+
+# Captured tab screenshots (may contain private data)
+screenshots/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
